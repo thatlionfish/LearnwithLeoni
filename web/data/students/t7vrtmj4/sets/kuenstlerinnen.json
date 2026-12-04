@@ -1,0 +1,654 @@
+{
+  "id": "kuenstlerinnen",
+  "title": "Frauen in der Kunstgeschichte",
+  "titleTranslation": "Women in art history",
+  "variety": "de",
+  "status": "published",
+  "cards": [
+    {
+      "id": "kuenstlerin",
+      "term": "die Künstlerin",
+      "plural": "die Künstlerinnen",
+      "translation": "(female) artist",
+      "example": "Sofonisba Anguissola ist eine bekannte Künstlerin aus Italien.",
+      "exampleTranslation": "Sofonisba Anguissola is a well-known artist from Italy.",
+      "hint": "Eine Frau, die Bilder malt oder Kunst macht.",
+      "audio": "audio/tts/kuenstlerinnen-kuenstlerin.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-kuenstlerin-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-kuenstlerin-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-kuenstlerin-tipp.mp3"
+    },
+    {
+      "id": "ausnahme",
+      "term": "die Ausnahme",
+      "plural": "die Ausnahmen",
+      "translation": "exception",
+      "example": "Eine Frau als Malerin ist im 17. Jahrhundert eine große Ausnahme.",
+      "exampleTranslation": "A woman as a painter is a great exception in the 17th century.",
+      "hint": "Etwas, das nicht normal ist und nur selten passiert.",
+      "audio": "audio/tts/kuenstlerinnen-ausnahme.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-ausnahme-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-ausnahme-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-ausnahme-tipp.mp3"
+    },
+    {
+      "id": "werkstatt",
+      "term": "die Werkstatt",
+      "plural": "die Werkstätten",
+      "translation": "workshop, studio",
+      "example": "Artemisia lernt das Malen in der Werkstatt von ihrem Vater.",
+      "exampleTranslation": "Artemisia learns to paint in her father's workshop.",
+      "hint": "Ein Raum, in dem man mit den Händen arbeitet. Ein Maler hat dort seine Farben und Pinsel.",
+      "audio": "audio/tts/kuenstlerinnen-werkstatt.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-werkstatt-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-werkstatt-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-werkstatt-tipp.mp3"
+    },
+    {
+      "id": "akademie",
+      "term": "die Akademie",
+      "plural": "die Akademien",
+      "translation": "academy",
+      "example": "Lange dürfen Frauen nicht an der Akademie studieren.",
+      "exampleTranslation": "For a long time, women are not allowed to study at the academy.",
+      "hint": "Eine Schule für Kunst. Dort lernen junge Leute malen und zeichnen.",
+      "audio": "audio/tts/kuenstlerinnen-akademie.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-akademie-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-akademie-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-akademie-tipp.mp3"
+    },
+    {
+      "id": "mitglied",
+      "term": "das Mitglied",
+      "plural": "die Mitglieder",
+      "translation": "member",
+      "example": "Artemisia ist das erste weibliche Mitglied der Akademie in Florenz.",
+      "exampleTranslation": "Artemisia is the first female member of the academy in Florence.",
+      "hint": "Eine Person, die zu einer Gruppe oder einem Verein gehört.",
+      "audio": "audio/tts/kuenstlerinnen-mitglied.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-mitglied-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-mitglied-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-mitglied-tipp.mp3"
+    },
+    {
+      "id": "hofmalerin",
+      "term": "die Hofmalerin",
+      "plural": "die Hofmalerinnen",
+      "translation": "(female) court painter",
+      "example": "Sofonisba arbeitet als Hofmalerin beim spanischen König.",
+      "exampleTranslation": "Sofonisba works as court painter for the Spanish king.",
+      "hint": "Eine Frau, die für einen König oder eine Königin Bilder malt.",
+      "audio": "audio/tts/kuenstlerinnen-hofmalerin.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-hofmalerin-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-hofmalerin-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-hofmalerin-tipp.mp3"
+    },
+    {
+      "id": "beruehmt",
+      "term": "berühmt",
+      "translation": "famous",
+      "example": "Angelika Kauffmann ist schon zu Lebzeiten in ganz Europa berühmt.",
+      "exampleTranslation": "Angelika Kauffmann is already famous all over Europe during her lifetime.",
+      "hint": "Sehr viele Menschen kennen diese Person.",
+      "audio": "audio/tts/kuenstlerinnen-beruehmt.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-beruehmt-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-beruehmt-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-beruehmt-tipp.mp3"
+    },
+    {
+      "id": "vergessen",
+      "term": "vergessen",
+      "translation": "forgotten; to forget",
+      "example": "Nach ihrem Tod ist Artemisia lange vergessen.",
+      "exampleTranslation": "After her death, Artemisia is forgotten for a long time.",
+      "hint": "Niemand denkt mehr daran, niemand weiß es mehr.",
+      "audio": "audio/tts/kuenstlerinnen-vergessen.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-vergessen-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-vergessen-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-vergessen-tipp.mp3"
+    },
+    {
+      "id": "vorbild",
+      "term": "das Vorbild",
+      "plural": "die Vorbilder",
+      "translation": "role model",
+      "example": "Heute ist Artemisia ein Vorbild für viele junge Frauen.",
+      "exampleTranslation": "Today Artemisia is a role model for many young women.",
+      "hint": "Eine Person, die man gut findet. Man möchte so sein wie sie.",
+      "audio": "audio/tts/kuenstlerinnen-vorbild.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-vorbild-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-vorbild-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-vorbild-tipp.mp3"
+    },
+    {
+      "id": "verboten",
+      "term": "verboten",
+      "translation": "forbidden",
+      "example": "Für Frauen ist das Zeichnen von nackten Modellen lange verboten.",
+      "exampleTranslation": "For a long time, drawing nude models is forbidden for women.",
+      "hint": "Man darf es nicht machen. Das Gegenteil von erlaubt.",
+      "audio": "audio/tts/kuenstlerinnen-verboten.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-verboten-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-verboten-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-verboten-tipp.mp3"
+    },
+    {
+      "id": "akt",
+      "term": "der Akt",
+      "plural": "die Akte",
+      "translation": "nude (painting)",
+      "example": "Paula Modersohn-Becker malt sich 1906 selbst als Akt.",
+      "exampleTranslation": "In 1906, Paula Modersohn-Becker paints herself as a nude.",
+      "hint": "Ein Bild von einem Menschen ohne Kleider.",
+      "audio": "audio/tts/kuenstlerinnen-akt.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-akt-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-akt-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-akt-tipp.mp3"
+    },
+    {
+      "id": "verstecken",
+      "term": "verstecken",
+      "translation": "to hide",
+      "example": "Gabriele Münter muss die Bilder vor den Nazis verstecken.",
+      "exampleTranslation": "Gabriele Münter has to hide the paintings from the Nazis.",
+      "hint": "Etwas an einen geheimen Ort legen, damit es niemand findet.",
+      "audio": "audio/tts/kuenstlerinnen-verstecken.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-verstecken-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-verstecken-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-verstecken-tipp.mp3"
+    },
+    {
+      "id": "keller",
+      "term": "der Keller",
+      "plural": "die Keller",
+      "translation": "cellar, basement",
+      "example": "Die Bilder liegen viele Jahre im Keller von ihrem Haus in Murnau.",
+      "exampleTranslation": "The paintings lie in the cellar of her house in Murnau for many years.",
+      "hint": "Ein Raum unter dem Haus, unter der Erde. Dort ist es dunkel und kühl.",
+      "audio": "audio/tts/kuenstlerinnen-keller.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-keller-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-keller-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-keller-tipp.mp3"
+    },
+    {
+      "id": "schenken",
+      "term": "schenken",
+      "translation": "to give (as a gift)",
+      "example": "Zu ihrem achtzigsten Geburtstag möchte sie der Stadt München die Bilder schenken.",
+      "exampleTranslation": "For her eightieth birthday, she wants to give the paintings to the city of Munich.",
+      "hint": "Jemandem etwas geben, ohne Geld dafür zu bekommen. Zum Beispiel zum Geburtstag.",
+      "audio": "audio/tts/kuenstlerinnen-schenken.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-schenken-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-schenken-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-schenken-tipp.mp3"
+    },
+    {
+      "id": "gleichberechtigung",
+      "term": "die Gleichberechtigung",
+      "translation": "equality, equal rights",
+      "example": "Die Guerrilla Girls kämpfen für die Gleichberechtigung in der Kunst.",
+      "exampleTranslation": "The Guerrilla Girls fight for equality in art.",
+      "hint": "Frauen und Männer haben die gleichen Rechte und die gleichen Chancen.",
+      "audio": "audio/tts/kuenstlerinnen-gleichberechtigung.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-gleichberechtigung-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-gleichberechtigung-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-gleichberechtigung-tipp.mp3"
+    },
+    {
+      "id": "sichtbar",
+      "term": "sichtbar",
+      "translation": "visible",
+      "example": "Sie wollen die Künstlerinnen in den Museen sichtbar machen.",
+      "exampleTranslation": "They want to make the women artists visible in the museums.",
+      "hint": "Man kann es mit den Augen sehen. Es ist nicht versteckt.",
+      "audio": "audio/tts/kuenstlerinnen-sichtbar.mp3",
+      "exampleAudio": "audio/tts/kuenstlerinnen-sichtbar-satz.mp3",
+      "gapAudio": "audio/tts/kuenstlerinnen-sichtbar-luecke.mp3",
+      "hintAudio": "audio/tts/kuenstlerinnen-sichtbar-tipp.mp3"
+    }
+  ],
+  "cloze": [
+    {
+      "id": "k1",
+      "text": "Artemisia Gentileschi lernt das Malen bei ihrem ___.",
+      "answers": [
+        "Vater"
+      ],
+      "options": [
+        "Vater",
+        "Onkel",
+        "Bruder"
+      ],
+      "translation": "Artemisia Gentileschi learns to paint from her father.",
+      "hint": "Er heißt Orazio und ist selbst Maler in Rom."
+    },
+    {
+      "id": "k2",
+      "text": "Sofonisba Anguissola wird über ___ Jahre alt.",
+      "answers": [
+        "neunzig",
+        "90"
+      ],
+      "options": [
+        "neunzig",
+        "siebzig",
+        "fünfzig"
+      ],
+      "translation": "Sofonisba Anguissola lives to be over ninety.",
+      "hint": "Sie lebt sehr lange, von etwa 1532 bis 1625."
+    },
+    {
+      "id": "k3",
+      "text": "Angelika Kauffmann wird 1741 in ___ in der Schweiz geboren.",
+      "answers": [
+        "Chur"
+      ],
+      "options": [
+        "Chur",
+        "Zürich",
+        "Basel"
+      ],
+      "translation": "Angelika Kauffmann is born in Chur in Switzerland in 1741.",
+      "hint": "Die Hauptstadt von Graubünden."
+    },
+    {
+      "id": "k4",
+      "text": "1768 sind in der Royal Academy in London nur ___ Frauen dabei.",
+      "answers": [
+        "zwei",
+        "2"
+      ],
+      "options": [
+        "zwei",
+        "zehn",
+        "zwanzig"
+      ],
+      "translation": "In 1768, only two women are part of the Royal Academy in London.",
+      "hint": "Angelika Kauffmann und Mary Moser."
+    },
+    {
+      "id": "k5",
+      "text": "Paula Modersohn-Becker lebt in Worpswede, einem Künstlerdorf bei ___.",
+      "answers": [
+        "Bremen"
+      ],
+      "options": [
+        "Bremen",
+        "Berlin",
+        "München"
+      ],
+      "translation": "Paula Modersohn-Becker lives in Worpswede, an artists' village near Bremen.",
+      "hint": "Eine Stadt im Norden von Deutschland. Bekannt sind ihre Stadtmusikanten."
+    },
+    {
+      "id": "k6",
+      "text": "Die Guerrilla Girls tragen ___ von Gorillas.",
+      "answers": [
+        "Masken"
+      ],
+      "options": [
+        "Masken",
+        "Hüte",
+        "Kleider"
+      ],
+      "translation": "The Guerrilla Girls wear gorilla masks.",
+      "hint": "Man trägt sie vor dem Gesicht, zum Beispiel an der Fasnacht."
+    }
+  ],
+  "listening": [
+    {
+      "id": "h1",
+      "title": "Warum kennen wir so wenige Malerinnen?",
+      "titleTranslation": "Why do we know so few women painters?",
+      "text": "In den Kunstbüchern stehen viele Namen von Malern, aber nur wenige Namen von Malerinnen. Warum ist das so?\nViele Jahrhunderte lang dürfen Frauen nicht an der Akademie studieren. Das Zeichnen von nackten Modellen ist für sie verboten.\nDie meisten Malerinnen sind Töchter von Malern. Sie lernen in der Werkstatt von ihrem Vater.\nOft sind sie zu Lebzeiten berühmt. Aber nach ihrem Tod schreiben Männer die Kunstgeschichte, und die Frauen werden vergessen.\nIm Jahr 1985 gründen Künstlerinnen in New York die Gruppe Guerrilla Girls. Sie tragen Masken von Gorillas, so kennt niemand ihre Namen.\nIhr Plakat von 1989 sagt, im Metropolitan Museum sind weniger als fünf Prozent der modernen Künstler Frauen, aber fünfundachtzig Prozent der Akte zeigen Frauen.",
+      "questions": [
+        {
+          "q": "Was dürfen Frauen viele Jahrhunderte lang nicht?",
+          "options": [
+            "An der Akademie studieren",
+            "Bilder kaufen",
+            "Ins Museum gehen"
+          ],
+          "answer": 0,
+          "translation": "What are women not allowed to do for many centuries?"
+        },
+        {
+          "q": "Wo lernen die meisten Malerinnen?",
+          "options": [
+            "In einem Kloster",
+            "In der Werkstatt von ihrem Vater",
+            "An einer Schule in Paris"
+          ],
+          "answer": 1,
+          "translation": "Where do most women painters learn?"
+        },
+        {
+          "q": "Warum werden die Frauen nach ihrem Tod vergessen?",
+          "options": [
+            "Ihre Bilder sind nicht gut",
+            "Sie malen nur kleine Bilder",
+            "Männer schreiben die Kunstgeschichte"
+          ],
+          "answer": 2,
+          "translation": "Why are the women forgotten after their death?"
+        },
+        {
+          "q": "Warum tragen die Guerrilla Girls Masken?",
+          "options": [
+            "Weil es kalt ist",
+            "So kennt niemand ihre Namen",
+            "Weil sie Theater spielen"
+          ],
+          "answer": 1,
+          "translation": "Why do the Guerrilla Girls wear masks?"
+        },
+        {
+          "q": "Wie viele moderne Künstler im Metropolitan Museum sind Frauen?",
+          "options": [
+            "Weniger als fünf Prozent",
+            "Etwa die Hälfte",
+            "Fünfundachtzig Prozent"
+          ],
+          "answer": 0,
+          "translation": "How many of the modern artists in the Metropolitan Museum are women?"
+        }
+      ],
+      "audio": "audio/tts/kuenstlerinnen-h1.mp3"
+    },
+    {
+      "id": "h2",
+      "title": "Artemisia Gentileschi",
+      "titleTranslation": "Artemisia Gentileschi",
+      "text": "Artemisia Gentileschi wird 1593 in Rom geboren. Ihr Vater Orazio ist Maler, und sie lernt in seiner Werkstatt.\nSchon mit siebzehn Jahren malt sie große Bilder. Sie malt mit starkem Licht und tiefem Schatten, wie der berühmte Maler Caravaggio.\nAuf ihren Bildern sind oft starke Frauen aus der Bibel, zum Beispiel Judith. Diese Frauen sind nicht schwach, sie handeln selbst.\nIm Jahr 1616 wird Artemisia das erste weibliche Mitglied der Akademie in Florenz. Das ist eine große Ausnahme.\nSpäter lebt sie in Neapel und hat dort eine eigene Werkstatt. Sie stirbt um 1654.\nNach ihrem Tod ist sie lange vergessen. Heute hängen ihre Bilder in großen Museen, und sie ist ein Vorbild für viele Frauen.",
+      "questions": [
+        {
+          "q": "Wo wird Artemisia geboren?",
+          "options": [
+            "In Florenz",
+            "In Neapel",
+            "In Rom"
+          ],
+          "answer": 2,
+          "translation": "Where is Artemisia born?"
+        },
+        {
+          "q": "Wie malt sie?",
+          "options": [
+            "Mit starkem Licht und tiefem Schatten",
+            "Mit zarten, hellen Farben",
+            "Nur mit Schwarz und Weiß"
+          ],
+          "answer": 0,
+          "translation": "How does she paint?"
+        },
+        {
+          "q": "Wen malt sie oft?",
+          "options": [
+            "Kinder beim Spielen",
+            "Starke Frauen aus der Bibel",
+            "Landschaften mit Bäumen"
+          ],
+          "answer": 1,
+          "translation": "Whom does she often paint?"
+        },
+        {
+          "q": "Was passiert im Jahr 1616?",
+          "options": [
+            "Sie heiratet in Rom",
+            "Sie zieht nach Neapel",
+            "Sie wird Mitglied der Akademie in Florenz"
+          ],
+          "answer": 2,
+          "translation": "What happens in 1616?"
+        },
+        {
+          "q": "Was ist Artemisia heute?",
+          "options": [
+            "Ein Vorbild für viele Frauen",
+            "Ganz vergessen",
+            "Nur in Italien bekannt"
+          ],
+          "answer": 0,
+          "translation": "What is Artemisia today?"
+        }
+      ],
+      "audio": "audio/tts/kuenstlerinnen-h2.mp3"
+    },
+    {
+      "id": "h3",
+      "title": "Im Museum: Sofonisba Anguissola",
+      "titleTranslation": "At the museum: Sofonisba Anguissola",
+      "text": "Führer: Hier sehen Sie ein Bild von Sofonisba Anguissola. Sie kommt aus Cremona in Italien.\nAnna: Eine Malerin im sechzehnten Jahrhundert? Das ist ja eine Ausnahme!\nFührer: Ja. Ihr Vater ist kein Maler, aber er lässt alle seine Töchter malen lernen. Das ist damals sehr modern.\nAnna: Und was ist das hier? Ein Junge, der weint?\nFührer: Genau. Michelangelo sagt, ein lachendes Mädchen ist leicht, ein weinender Junge ist schwer. Also zeichnet sie ihren kleinen Bruder, ein Krebs beißt ihn in den Finger.\nAnna: Toll! Und was macht sie später?\nFührer: 1559 geht sie nach Madrid. Sie wird Hofmalerin beim spanischen König und malt die ganze Familie.\nAnna: Wie lange lebt sie?\nFührer: Sehr lange, über neunzig Jahre. Noch als alte Frau besucht sie der junge Maler Anthonis van Dyck.",
+      "questions": [
+        {
+          "q": "Woher kommt Sofonisba Anguissola?",
+          "options": [
+            "Aus Madrid",
+            "Aus Cremona",
+            "Aus Florenz"
+          ],
+          "answer": 1,
+          "translation": "Where does Sofonisba Anguissola come from?"
+        },
+        {
+          "q": "Was ist an ihrem Vater besonders?",
+          "options": [
+            "Er ist ein berühmter Maler",
+            "Er verbietet ihr das Malen",
+            "Er lässt alle Töchter malen lernen"
+          ],
+          "answer": 2,
+          "translation": "What is special about her father?"
+        },
+        {
+          "q": "Was ist laut Michelangelo schwer zu zeichnen?",
+          "options": [
+            "Ein weinender Junge",
+            "Ein lachendes Mädchen",
+            "Eine alte Frau"
+          ],
+          "answer": 0,
+          "translation": "According to Michelangelo, what is hard to draw?"
+        },
+        {
+          "q": "Was beißt den Bruder in den Finger?",
+          "options": [
+            "Ein Hund",
+            "Eine Katze",
+            "Ein Krebs"
+          ],
+          "answer": 2,
+          "translation": "What bites the brother's finger?"
+        },
+        {
+          "q": "Was ist Sofonisba in Madrid?",
+          "options": [
+            "Lehrerin an der Akademie",
+            "Hofmalerin beim König",
+            "Köchin im Schloss"
+          ],
+          "answer": 1,
+          "translation": "What is Sofonisba in Madrid?"
+        }
+      ],
+      "audio": "audio/tts/kuenstlerinnen-h3.mp3"
+    },
+    {
+      "id": "h4",
+      "title": "Angelika Kauffmann und die Royal Academy",
+      "titleTranslation": "Angelika Kauffmann and the Royal Academy",
+      "text": "Angelika Kauffmann wird 1741 in Chur geboren. Ihr Vater ist Maler, und schon als Kind reist sie mit ihm durch Italien.\nSie kann sehr gut malen, aber auch sehr gut singen. Lange weiß sie nicht, ob sie Malerin oder Sängerin werden soll.\nIm Jahr 1766 geht sie nach London. Dort wird sie schnell berühmt, alle wollen ein Bild von ihr.\n1768 gründen Künstler in London die Royal Academy. Unter den Mitgliedern sind nur zwei Frauen, Angelika Kauffmann und Mary Moser.\nAuf einem Gruppenbild zeichnen die Männer ein nacktes Modell. Die zwei Frauen dürfen nicht dabei sein. Man sieht sie nur als kleine Bilder an der Wand.\nSpäter lebt Angelika Kauffmann in Rom. Als sie 1807 stirbt, kommen sehr viele Menschen zu ihrer Beerdigung.",
+      "questions": [
+        {
+          "q": "Wo wird Angelika Kauffmann geboren?",
+          "options": [
+            "In London",
+            "In Chur",
+            "In Rom"
+          ],
+          "answer": 1,
+          "translation": "Where is Angelika Kauffmann born?"
+        },
+        {
+          "q": "Was kann sie außer Malen auch sehr gut?",
+          "options": [
+            "Singen",
+            "Tanzen",
+            "Kochen"
+          ],
+          "answer": 0,
+          "translation": "What else can she do very well besides painting?"
+        },
+        {
+          "q": "Was passiert in London?",
+          "options": [
+            "Niemand kennt sie",
+            "Sie studiert an einer Schule",
+            "Sie wird schnell berühmt"
+          ],
+          "answer": 2,
+          "translation": "What happens in London?"
+        },
+        {
+          "q": "Wie viele Frauen sind 1768 in der Royal Academy?",
+          "options": [
+            "Keine",
+            "Zwei",
+            "Zehn"
+          ],
+          "answer": 1,
+          "translation": "How many women are in the Royal Academy in 1768?"
+        },
+        {
+          "q": "Wo sieht man die zwei Frauen auf dem Gruppenbild?",
+          "options": [
+            "Ganz vorne beim Modell",
+            "Hinter der Tür",
+            "Als kleine Bilder an der Wand"
+          ],
+          "answer": 2,
+          "translation": "Where can you see the two women in the group painting?"
+        }
+      ],
+      "audio": "audio/tts/kuenstlerinnen-h4.mp3"
+    },
+    {
+      "id": "h5",
+      "title": "Paula Modersohn-Becker",
+      "titleTranslation": "Paula Modersohn-Becker",
+      "text": "Paula Becker wird 1876 in Dresden geboren. Als junge Frau zieht sie nach Worpswede, in ein Künstlerdorf bei Bremen.\nDort heiratet sie den Maler Otto Modersohn. Aber sie will mehr lernen und fährt immer wieder nach Paris.\nIhre Bilder sind einfach und kräftig. Sie malt Bäuerinnen, Kinder und Mütter, mit großen Formen und wenig Details.\n1906 malt sie sich selbst als Akt. Sie ist wahrscheinlich die erste Malerin, die so ein Selbstporträt malt.\nIm Jahr 1907 bekommt sie eine Tochter. Nur achtzehn Tage später stirbt sie, mit nur einunddreißig Jahren.\nZu Lebzeiten verkauft sie nur sehr wenige Bilder. Aber 1927 bekommt sie in Bremen ein eigenes Museum, das erste Museum für eine Malerin.",
+      "questions": [
+        {
+          "q": "Wohin zieht Paula als junge Frau?",
+          "options": [
+            "Nach Worpswede",
+            "Nach Dresden",
+            "Nach Berlin"
+          ],
+          "answer": 0,
+          "translation": "Where does Paula move as a young woman?"
+        },
+        {
+          "q": "Wohin fährt sie immer wieder?",
+          "options": [
+            "Nach Rom",
+            "Nach Paris",
+            "Nach London"
+          ],
+          "answer": 1,
+          "translation": "Where does she travel again and again?"
+        },
+        {
+          "q": "Was malt sie 1906?",
+          "options": [
+            "Ihren Mann im Garten",
+            "Ihre Tochter",
+            "Sich selbst als Akt"
+          ],
+          "answer": 2,
+          "translation": "What does she paint in 1906?"
+        },
+        {
+          "q": "Wie alt wird Paula?",
+          "options": [
+            "Einundvierzig Jahre",
+            "Einunddreißig Jahre",
+            "Dreiundachtzig Jahre"
+          ],
+          "answer": 1,
+          "translation": "How old does Paula get?"
+        },
+        {
+          "q": "Was ist das Besondere am Museum in Bremen?",
+          "options": [
+            "Es ist das erste Museum für eine Malerin",
+            "Es ist das größte Museum in Deutschland",
+            "Es zeigt nur Bilder von Otto Modersohn"
+          ],
+          "answer": 0,
+          "translation": "What is special about the museum in Bremen?"
+        }
+      ],
+      "audio": "audio/tts/kuenstlerinnen-h5.mp3"
+    },
+    {
+      "id": "h6",
+      "title": "Der Schatz im Keller",
+      "titleTranslation": "The treasure in the cellar",
+      "text": "Führerin: Willkommen im Münter-Haus in Murnau! Hier wohnt die Malerin Gabriele Münter.\nTom: Ist sie nicht beim „Blauen Reiter“?\nFührerin: Genau. Sie malt mit leuchtenden Farben, und sie lebt lange mit Wassily Kandinsky zusammen.\nTom: Und wo ist Kandinsky?\nFührerin: 1914 beginnt der Krieg, und er muss zurück nach Russland. Viele von seinen Bildern bleiben hier bei ihr.\nTom: Aber die Nazis mögen diese moderne Kunst doch nicht.\nFührerin: Richtig. Darum muss Gabriele Münter die Bilder verstecken. Sie liegen viele Jahre im Keller, und niemand findet sie.\nTom: Und was passiert mit den Bildern nach dem Krieg?\nFührerin: Zu ihrem achtzigsten Geburtstag, im Jahr 1957, schenkt sie Hunderte Bilder der Stadt München. Heute kann man sie im Lenbachhaus sehen.",
+      "questions": [
+        {
+          "q": "Wo ist das Haus von Gabriele Münter?",
+          "options": [
+            "In München",
+            "In Murnau",
+            "In Moskau"
+          ],
+          "answer": 1,
+          "translation": "Where is Gabriele Münter's house?"
+        },
+        {
+          "q": "Mit wem lebt sie lange zusammen?",
+          "options": [
+            "Mit Franz Marc",
+            "Mit Paul Klee",
+            "Mit Wassily Kandinsky"
+          ],
+          "answer": 2,
+          "translation": "Who does she live with for a long time?"
+        },
+        {
+          "q": "Warum geht Kandinsky 1914 weg?",
+          "options": [
+            "Der Krieg beginnt",
+            "Er hat kein Geld mehr",
+            "Er will in Paris malen"
+          ],
+          "answer": 0,
+          "translation": "Why does Kandinsky leave in 1914?"
+        },
+        {
+          "q": "Wo versteckt Gabriele Münter die Bilder?",
+          "options": [
+            "Im Garten",
+            "Im Keller",
+            "In einer Kirche"
+          ],
+          "answer": 1,
+          "translation": "Where does Gabriele Münter hide the paintings?"
+        },
+        {
+          "q": "Was macht sie 1957 mit den Bildern?",
+          "options": [
+            "Sie verkauft sie nach Amerika",
+            "Sie malt neue Farben darauf",
+            "Sie schenkt sie der Stadt München"
+          ],
+          "answer": 2,
+          "translation": "What does she do with the paintings in 1957?"
+        }
+      ],
+      "audio": "audio/tts/kuenstlerinnen-h6.mp3"
+    }
+  ]
+}
