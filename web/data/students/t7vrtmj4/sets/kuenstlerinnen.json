@@ -75,8 +75,8 @@
       "term": "die Hofmalerin",
       "plural": "die Hofmalerinnen",
       "translation": "(female) court painter",
-      "example": "Sofonisba arbeitet als Hofmalerin beim spanischen König.",
-      "exampleTranslation": "Sofonisba works as court painter for the Spanish king.",
+      "example": "Am spanischen Hof malt Sofonisba wie eine Hofmalerin, aber offiziell ist sie Hofdame.",
+      "exampleTranslation": "At the Spanish court Sofonisba paints like a court painter, but officially she is a lady-in-waiting.",
       "hint": "Eine Frau, die für einen König oder eine Königin Bilder malt.",
       "audio": "audio/tts/kuenstlerinnen-hofmalerin.mp3",
       "exampleAudio": "audio/tts/kuenstlerinnen-hofmalerin-satz.mp3",
@@ -418,7 +418,7 @@
       "id": "h3",
       "title": "Im Museum: Sofonisba Anguissola",
       "titleTranslation": "At the museum: Sofonisba Anguissola",
-      "text": "Führer: Hier sehen Sie ein Bild von Sofonisba Anguissola. Sie kommt aus Cremona in Italien.\nAnna: Eine Malerin im sechzehnten Jahrhundert? Das ist ja eine Ausnahme!\nFührer: Ja. Ihr Vater ist kein Maler, aber er lässt alle seine Töchter malen lernen. Das ist damals sehr modern.\nAnna: Und was ist das hier? Ein Junge, der weint?\nFührer: Genau. Michelangelo sagt, ein lachendes Mädchen ist leicht, ein weinender Junge ist schwer. Also zeichnet sie ihren kleinen Bruder, ein Krebs beißt ihn in den Finger.\nAnna: Toll! Und was macht sie später?\nFührer: 1559 geht sie nach Madrid. Sie wird Hofmalerin beim spanischen König und malt die ganze Familie.\nAnna: Wie lange lebt sie?\nFührer: Sehr lange, über neunzig Jahre. Noch als alte Frau besucht sie der junge Maler Anthonis van Dyck.",
+      "text": "Führer: Hier sehen Sie ein Bild von Sofonisba Anguissola. Sie kommt aus Cremona in Italien.\nAnna: Eine Malerin im sechzehnten Jahrhundert? Das ist ja eine Ausnahme!\nFührer: Ja. Ihr Vater ist kein Maler, aber er lässt alle seine Töchter malen lernen. Das ist damals sehr modern.\nAnna: Und was ist das hier? Ein Junge, der weint?\nFührer: Genau. Michelangelo sagt, ein lachendes Mädchen ist leicht, ein weinender Junge ist schwer. Also zeichnet sie ihren kleinen Bruder, ein Krebs beißt ihn in den Finger.\nAnna: Toll! Und was macht sie später?\nFührer: 1559 geht sie nach Madrid. Sie wird Hofdame der Königin und gibt ihr Malunterricht. Sie malt auch die Familie vom König.\nAnna: Wie lange lebt sie?\nFührer: Sehr lange, über neunzig Jahre. Noch als alte Frau besucht sie der junge Maler Anthonis van Dyck.",
       "questions": [
         {
           "q": "Woher kommt Sofonisba Anguissola?",
@@ -464,7 +464,7 @@
           "q": "Was ist Sofonisba in Madrid?",
           "options": [
             "Lehrerin an der Akademie",
-            "Hofmalerin beim König",
+            "Hofdame der Königin",
             "Köchin im Schloss"
           ],
           "answer": 1,

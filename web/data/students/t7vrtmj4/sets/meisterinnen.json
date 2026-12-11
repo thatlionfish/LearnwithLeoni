@@ -164,8 +164,8 @@
       "term": "die Rose",
       "plural": "die Rosen",
       "translation": "rose",
-      "example": "In der Hand hält die Königin eine einzige große Rose.",
-      "exampleTranslation": "The queen holds a single large rose in her hand.",
+      "example": "In der Hand hält die Königin eine rosa Rose.",
+      "exampleTranslation": "The queen holds a pink rose in her hand.",
       "hint": "Eine Blume mit Dornen. Man schenkt sie oft aus Liebe, besonders in Rot.",
       "audio": "audio/tts/meisterinnen-rose.mp3",
       "exampleAudio": "audio/tts/meisterinnen-rose-satz.mp3",
@@ -189,8 +189,8 @@
       "id": "seide",
       "term": "die Seide",
       "translation": "silk",
-      "example": "Ihr Kleid ist aus Seide und glänzt silbergrau.",
-      "exampleTranslation": "Her dress is made of silk and shines silver-grey.",
+      "example": "Ihr Kleid ist aus Seide und glänzt blaugrau.",
+      "exampleTranslation": "Her dress is made of silk and shines blue-grey.",
       "hint": "Ein feiner, glänzender Stoff. Er kommt ursprünglich aus China.",
       "audio": "audio/tts/meisterinnen-seide.mp3",
       "exampleAudio": "audio/tts/meisterinnen-seide-satz.mp3",
@@ -360,7 +360,7 @@
       "id": "h2",
       "title": "Clara Peeters und das Stillleben",
       "titleTranslation": "Clara Peeters and the still life",
-      "text": "Clara Peeters wird um 1588 geboren, wahrscheinlich in Antwerpen. Über ihr Leben weiß man fast nichts.\nSie malt Stillleben, also Bilder ohne Menschen. Man sieht Käse, Brot, Fisch und glänzendes Geschirr.\nEin besonderer Trick ist, in den glänzenden Bechern versteckt sie manchmal ein winziges Spiegelbild von sich selbst.\nAuf einem bekannten Bild liegen links zwei große Käse. Einer ist angeschnitten, und darauf steht ein Teller mit Brot.\nIn der Mitte steht ein brauner Krug. Rechts steht ein hohes Glas mit goldbraunem Wein, ohne Schaum.\nVorne liegen zwei Brezeln, Mandeln und ein blauweißer Teller mit getrockneten Früchten. Heute hängt das Bild im Mauritshuis in Den Haag.",
+      "text": "Wann Clara Peeters geboren wird, weiß man nicht genau, wahrscheinlich um 1590. Sie lebt wohl in Antwerpen. Über ihr Leben weiß man fast nichts.\nSie malt Stillleben, also Bilder ohne Menschen. Man sieht Käse, Brot, Fisch und glänzendes Geschirr.\nEin besonderer Trick ist, in den glänzenden Bechern versteckt sie manchmal ein winziges Spiegelbild von sich selbst.\nAuf einem bekannten Bild liegen links zwei große Käse. Einer ist angeschnitten, und darauf steht ein Teller mit Brot.\nIn der Mitte steht ein brauner Krug. Rechts steht ein hohes Glas mit goldbraunem Wein, ohne Schaum.\nVorne liegen zwei Brezeln, Mandeln und ein blauweißer Teller mit getrockneten Früchten. Heute hängt das Bild im Mauritshuis in Den Haag.",
       "questions": [
         {
           "q": "Was weiß man über das Leben von Clara Peeters?",
@@ -478,7 +478,7 @@
       "id": "h4",
       "title": "Élisabeth Vigée Le Brun und die Königin",
       "titleTranslation": "Élisabeth Vigée Le Brun and the queen",
-      "text": "Élisabeth Vigée Le Brun wird 1755 in Paris geboren. Schon als junge Frau ist sie eine berühmte Porträtmalerin.\nSie malt die Königin Marie Antoinette viele Male. 1783 zeigt sie die Königin in einem einfachen weißen Kleid aus Baumwolle. Die Leute in Paris finden das skandalös.\nDarum malt sie schnell ein neues Bild. Jetzt trägt die Königin ein silbergraues Kleid aus Seide und einen Hut mit Federn.\nIhre Haare sind gepudert. In der Hand hält sie nur eine einzige große, rosa Rose.\n1789 beginnt die Französische Revolution. Élisabeth flieht aus Frankreich und arbeitet in Italien, Österreich und Russland.\nIn ihrem Leben malt sie über sechshundert Porträts.",
+      "text": "Élisabeth Vigée Le Brun wird 1755 in Paris geboren. Schon als junge Frau ist sie eine berühmte Porträtmalerin.\nSie malt die Königin Marie Antoinette mehr als zwanzig Mal. 1783 zeigt sie die Königin in einem einfachen weißen Kleid aus Baumwolle. Die Leute in Paris finden das skandalös.\nDarum malt sie schnell ein neues Bild. Jetzt trägt die Königin ein blaugraues Kleid aus Seide und Perlen.\nIhre Haare sind gepudert. In der Hand hält sie eine rosa Rose.\n1789 beginnt die Französische Revolution. Élisabeth flieht aus Frankreich und arbeitet in Italien, Österreich und Russland.\nSpäter kommt sie zurück nach Paris. Dort stirbt sie 1842.",
       "questions": [
         {
           "q": "Was ist Élisabeth schon als junge Frau?",
@@ -514,7 +514,7 @@
           "q": "Was hält die Königin in der Hand?",
           "options": [
             "Einen ganzen Strauß",
-            "Eine einzige rosa Rose",
+            "Eine rosa Rose",
             "Einen Fächer"
           ],
           "answer": 1,
