@@ -1,0 +1,537 @@
+{
+  "id": "meisterinnen",
+  "title": "Malerinnen von 1550 bis 1800",
+  "titleTranslation": "Women painters from 1550 to 1800",
+  "variety": "de",
+  "status": "published",
+  "cards": [
+    {
+      "id": "schachbrett",
+      "term": "das Schachbrett",
+      "plural": "die Schachbretter",
+      "translation": "chessboard",
+      "example": "Vier Personen sitzen und stehen um ein Schachbrett.",
+      "exampleTranslation": "Four people sit and stand around a chessboard.",
+      "hint": "Ein Brett mit 64 schwarzen und weißen Feldern. Darauf spielt man mit König und Dame.",
+      "audio": "audio/tts/meisterinnen-schachbrett.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-schachbrett-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-schachbrett-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-schachbrett-tipp.mp3"
+    },
+    {
+      "id": "haube",
+      "term": "die Haube",
+      "plural": "die Hauben",
+      "translation": "bonnet, cap (for women)",
+      "example": "Hinter ihr schaut eine ältere Frau mit weißer Haube zu.",
+      "exampleTranslation": "Behind her, an older woman in a white bonnet is watching.",
+      "hint": "Eine Art Mütze aus Stoff für Frauen. Früher hat man sie oft getragen.",
+      "audio": "audio/tts/meisterinnen-haube.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-haube-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-haube-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-haube-tipp.mp3"
+    },
+    {
+      "id": "brille",
+      "term": "die Brille",
+      "plural": "die Brillen",
+      "translation": "glasses",
+      "example": "Auf dem falschen Bild trägt eine Frau eine Brille.",
+      "exampleTranslation": "In the fake painting, a woman is wearing glasses.",
+      "hint": "Man trägt sie auf der Nase, damit man besser sieht.",
+      "audio": "audio/tts/meisterinnen-brille.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-brille-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-brille-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-brille-tipp.mp3"
+    },
+    {
+      "id": "hof",
+      "term": "der Hof",
+      "plural": "die Höfe",
+      "translation": "(royal) court",
+      "example": "Sofonisba lebt viele Jahre am Hof in Madrid.",
+      "exampleTranslation": "Sofonisba lives at the court in Madrid for many years.",
+      "hint": "Dort wohnen und arbeiten der König, die Königin und viele andere Menschen.",
+      "audio": "audio/tts/meisterinnen-hof.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-hof-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-hof-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-hof-tipp.mp3"
+    },
+    {
+      "id": "stillleben",
+      "term": "das Stillleben",
+      "plural": "die Stillleben",
+      "translation": "still life",
+      "example": "Clara Peeters malt ein Stillleben mit Käse, Brot und Mandeln.",
+      "exampleTranslation": "Clara Peeters paints a still life with cheese, bread and almonds.",
+      "hint": "Ein Bild ohne Menschen. Man sieht Dinge auf einem Tisch, zum Beispiel Obst oder Blumen.",
+      "audio": "audio/tts/meisterinnen-stillleben.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-stillleben-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-stillleben-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-stillleben-tipp.mp3"
+    },
+    {
+      "id": "krug",
+      "term": "der Krug",
+      "plural": "die Krüge",
+      "translation": "jug",
+      "example": "In der Mitte steht ein brauner Krug.",
+      "exampleTranslation": "In the middle there is a brown jug.",
+      "hint": "Ein Gefäß mit Henkel für Wasser, Wein oder Bier.",
+      "audio": "audio/tts/meisterinnen-krug.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-krug-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-krug-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-krug-tipp.mp3"
+    },
+    {
+      "id": "kaese",
+      "term": "der Käse",
+      "translation": "cheese",
+      "example": "Links liegen zwei große Käse, einer ist angeschnitten.",
+      "exampleTranslation": "On the left there are two big cheeses, one of them is cut.",
+      "hint": "Man macht ihn aus Milch. In der Schweiz gibt es zum Beispiel Emmentaler.",
+      "audio": "audio/tts/meisterinnen-kaese.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-kaese-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-kaese-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-kaese-tipp.mp3"
+    },
+    {
+      "id": "schaum",
+      "term": "der Schaum",
+      "translation": "foam",
+      "example": "Im hohen Glas ist goldbrauner Wein ohne Schaum.",
+      "exampleTranslation": "In the tall glass there is golden-brown wine without foam.",
+      "hint": "Viele kleine weiße Blasen, zum Beispiel oben auf einem Bier.",
+      "audio": "audio/tts/meisterinnen-schaum.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-schaum-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-schaum-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-schaum-tipp.mp3"
+    },
+    {
+      "id": "staffelei",
+      "term": "die Staffelei",
+      "plural": "die Staffeleien",
+      "translation": "easel",
+      "example": "Judith Leyster sitzt vor einer Staffelei und dreht sich zu uns um.",
+      "exampleTranslation": "Judith Leyster sits in front of an easel and turns around to us.",
+      "hint": "Ein Gestell aus Holz. Darauf steht das Bild, während man malt.",
+      "audio": "audio/tts/meisterinnen-staffelei.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-staffelei-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-staffelei-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-staffelei-tipp.mp3"
+    },
+    {
+      "id": "pinsel",
+      "term": "der Pinsel",
+      "plural": "die Pinsel",
+      "translation": "brush",
+      "example": "Sie lächelt und hält einen Pinsel in der Hand.",
+      "exampleTranslation": "She smiles and holds a brush in her hand.",
+      "hint": "Damit trägt man die Farbe auf das Bild.",
+      "audio": "audio/tts/meisterinnen-pinsel.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-pinsel-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-pinsel-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-pinsel-tipp.mp3"
+    },
+    {
+      "id": "geige",
+      "term": "die Geige",
+      "plural": "die Geigen",
+      "translation": "violin",
+      "example": "Der Mann auf dem Bild spielt Geige und lacht.",
+      "exampleTranslation": "The man in the painting plays the violin and laughs.",
+      "hint": "Ein Musikinstrument mit vier Saiten. Man spielt es mit einem Bogen.",
+      "audio": "audio/tts/meisterinnen-geige.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-geige-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-geige-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-geige-tipp.mp3"
+    },
+    {
+      "id": "muetze",
+      "term": "die Mütze",
+      "plural": "die Mützen",
+      "translation": "cap",
+      "example": "Er trägt eine blaue Mütze.",
+      "exampleTranslation": "He is wearing a blue cap.",
+      "hint": "Man trägt sie auf dem Kopf. Sie ist weich und hat keinen Rand.",
+      "audio": "audio/tts/meisterinnen-muetze.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-muetze-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-muetze-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-muetze-tipp.mp3"
+    },
+    {
+      "id": "rose",
+      "term": "die Rose",
+      "plural": "die Rosen",
+      "translation": "rose",
+      "example": "In der Hand hält die Königin eine einzige große Rose.",
+      "exampleTranslation": "The queen holds a single large rose in her hand.",
+      "hint": "Eine Blume mit Dornen. Man schenkt sie oft aus Liebe, besonders in Rot.",
+      "audio": "audio/tts/meisterinnen-rose.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-rose-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-rose-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-rose-tipp.mp3"
+    },
+    {
+      "id": "strauss",
+      "term": "der Strauß",
+      "plural": "die Sträuße",
+      "translation": "bouquet",
+      "example": "Auf dem falschen Bild hält sie einen ganzen Strauß.",
+      "exampleTranslation": "In the fake painting, she holds a whole bouquet.",
+      "hint": "Viele Blumen zusammen, zum Beispiel als Geschenk zum Geburtstag.",
+      "audio": "audio/tts/meisterinnen-strauss.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-strauss-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-strauss-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-strauss-tipp.mp3"
+    },
+    {
+      "id": "seide",
+      "term": "die Seide",
+      "translation": "silk",
+      "example": "Ihr Kleid ist aus Seide und glänzt silbergrau.",
+      "exampleTranslation": "Her dress is made of silk and shines silver-grey.",
+      "hint": "Ein feiner, glänzender Stoff. Er kommt ursprünglich aus China.",
+      "audio": "audio/tts/meisterinnen-seide.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-seide-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-seide-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-seide-tipp.mp3"
+    },
+    {
+      "id": "gepudert",
+      "term": "gepudert",
+      "translation": "powdered",
+      "example": "Die Königin hat gepuderte Haare.",
+      "exampleTranslation": "The queen has powdered hair.",
+      "hint": "Mit einem feinen weißen Pulver bedeckt. Damals war das bei Haaren und Perücken sehr modern.",
+      "audio": "audio/tts/meisterinnen-gepudert.mp3",
+      "exampleAudio": "audio/tts/meisterinnen-gepudert-satz.mp3",
+      "gapAudio": "audio/tts/meisterinnen-gepudert-luecke.mp3",
+      "hintAudio": "audio/tts/meisterinnen-gepudert-tipp.mp3"
+    }
+  ],
+  "cloze": [
+    {
+      "id": "k1",
+      "text": "Sofonisba Anguissola malt ihre Schwestern beim ___.",
+      "answers": [
+        "Schachspiel"
+      ],
+      "options": [
+        "Schachspiel",
+        "Kartenspiel",
+        "Abendessen"
+      ],
+      "translation": "Sofonisba Anguissola paints her sisters playing chess.",
+      "hint": "Ein Spiel mit König, Dame und Bauern auf schwarzen und weißen Feldern."
+    },
+    {
+      "id": "k2",
+      "text": "In den glänzenden Bechern versteckt Clara Peeters ein winziges ___ von sich selbst.",
+      "answers": [
+        "Spiegelbild"
+      ],
+      "options": [
+        "Spiegelbild",
+        "Gedicht",
+        "Haar"
+      ],
+      "translation": "In the shiny goblets, Clara Peeters hides a tiny reflection of herself.",
+      "hint": "Das sieht man im Wasser oder in einem Glas, das glänzt."
+    },
+    {
+      "id": "k3",
+      "text": "Lange glaubt man, die Bilder von Judith Leyster sind von ___.",
+      "answers": [
+        "Frans Hals"
+      ],
+      "options": [
+        "Frans Hals",
+        "Rembrandt",
+        "Vermeer"
+      ],
+      "translation": "For a long time people believe Judith Leyster's paintings are by Frans Hals.",
+      "hint": "Ein berühmter Maler aus Haarlem. Sein Nachname ist auch ein Körperteil."
+    },
+    {
+      "id": "k4",
+      "text": "Judith Leyster unterschreibt mit einem J, einem L und einem ___.",
+      "answers": [
+        "Stern"
+      ],
+      "options": [
+        "Stern",
+        "Herz",
+        "Kreuz"
+      ],
+      "translation": "Judith Leyster signs with a J, an L and a star.",
+      "hint": "Er leuchtet nachts am Himmel."
+    },
+    {
+      "id": "k5",
+      "text": "Élisabeth Vigée Le Brun malt oft die Königin Marie ___.",
+      "answers": [
+        "Antoinette"
+      ],
+      "options": [
+        "Antoinette",
+        "Louise",
+        "Theresia"
+      ],
+      "translation": "Élisabeth Vigée Le Brun often paints Queen Marie Antoinette.",
+      "hint": "Die Frau von König Ludwig dem Sechzehnten von Frankreich."
+    },
+    {
+      "id": "k6",
+      "text": "1789 beginnt in Frankreich die ___.",
+      "answers": [
+        "Revolution"
+      ],
+      "options": [
+        "Revolution",
+        "Renaissance",
+        "Romantik"
+      ],
+      "translation": "In 1789 the Revolution begins in France.",
+      "hint": "Das Volk kämpft gegen den König."
+    }
+  ],
+  "listening": [
+    {
+      "id": "h1",
+      "title": "Sofonisba Anguissola und das Schachspiel",
+      "titleTranslation": "Sofonisba Anguissola and the chess game",
+      "text": "Sofonisba Anguissola wird um 1532 in Cremona in Italien geboren. Ihr Vater lässt seine Töchter Kunst und Musik lernen. Für Mädchen ist das damals ungewöhnlich.\nUm 1555 malt sie drei von ihren Schwestern beim Schachspiel. Vier Personen sitzen und stehen um ein Schachbrett.\nLinks sitzt Lucia in einem roten Kleid mit Goldmuster. Sie schaut uns direkt an.\nIn der Mitte lächelt die kleine Europa. Rechts hebt Minerva die Hand, als ob sie etwas sagen will.\nHinter ihr schaut eine ältere Frau mit weißer Haube zu. Im Hintergrund sieht man Bäume und Berge.\nSpäter lebt Sofonisba viele Jahre am Hof von König Philipp dem Zweiten in Spanien. Sie wird über neunzig Jahre alt.",
+      "questions": [
+        {
+          "q": "Wo wird Sofonisba geboren?",
+          "options": [
+            "In Madrid",
+            "In Cremona",
+            "In Rom"
+          ],
+          "answer": 1,
+          "translation": "Where is Sofonisba born?"
+        },
+        {
+          "q": "Wen malt sie beim Schachspiel?",
+          "options": [
+            "Ihre Schwestern",
+            "Ihre Eltern",
+            "Den König und die Königin"
+          ],
+          "answer": 0,
+          "translation": "Whom does she paint playing chess?"
+        },
+        {
+          "q": "Was trägt Lucia?",
+          "options": [
+            "Eine weiße Haube",
+            "Ein blaues Kleid",
+            "Ein rotes Kleid mit Goldmuster"
+          ],
+          "answer": 2,
+          "translation": "What is Lucia wearing?"
+        },
+        {
+          "q": "Was macht Minerva?",
+          "options": [
+            "Sie hebt die Hand",
+            "Sie schläft",
+            "Sie schaut uns an"
+          ],
+          "answer": 0,
+          "translation": "What is Minerva doing?"
+        },
+        {
+          "q": "Wo lebt Sofonisba später?",
+          "options": [
+            "In Paris",
+            "Am Hof in Spanien",
+            "Wieder in Cremona"
+          ],
+          "answer": 1,
+          "translation": "Where does Sofonisba live later?"
+        }
+      ],
+      "audio": "audio/tts/meisterinnen-h1.mp3"
+    },
+    {
+      "id": "h2",
+      "title": "Clara Peeters und das Stillleben",
+      "titleTranslation": "Clara Peeters and the still life",
+      "text": "Clara Peeters wird um 1588 geboren, wahrscheinlich in Antwerpen. Über ihr Leben weiß man fast nichts.\nSie malt Stillleben, also Bilder ohne Menschen. Man sieht Käse, Brot, Fisch und glänzendes Geschirr.\nEin besonderer Trick ist, in den glänzenden Bechern versteckt sie manchmal ein winziges Spiegelbild von sich selbst.\nAuf einem bekannten Bild liegen links zwei große Käse. Einer ist angeschnitten, und darauf steht ein Teller mit Brot.\nIn der Mitte steht ein brauner Krug. Rechts steht ein hohes Glas mit goldbraunem Wein, ohne Schaum.\nVorne liegen zwei Brezeln, Mandeln und ein blauweißer Teller mit getrockneten Früchten. Heute hängt das Bild im Mauritshuis in Den Haag.",
+      "questions": [
+        {
+          "q": "Was weiß man über das Leben von Clara Peeters?",
+          "options": [
+            "Sehr viel",
+            "Fast nichts",
+            "Nur den Namen von ihrem Mann"
+          ],
+          "answer": 1,
+          "translation": "What do we know about Clara Peeters' life?"
+        },
+        {
+          "q": "Was ist ein Stillleben?",
+          "options": [
+            "Ein Bild ohne Menschen",
+            "Ein Bild von einem König",
+            "Ein Bild von Pferden"
+          ],
+          "answer": 0,
+          "translation": "What is a still life?"
+        },
+        {
+          "q": "Was versteckt sie manchmal in den Bechern?",
+          "options": [
+            "Ihren Namen",
+            "Eine kleine Rose",
+            "Ein Spiegelbild von sich selbst"
+          ],
+          "answer": 2,
+          "translation": "What does she sometimes hide in the goblets?"
+        },
+        {
+          "q": "Was steht in der Mitte vom Bild?",
+          "options": [
+            "Ein hohes Glas Wein",
+            "Ein brauner Krug",
+            "Ein Teller mit Fisch"
+          ],
+          "answer": 1,
+          "translation": "What is in the middle of the painting?"
+        },
+        {
+          "q": "Was liegt vorne?",
+          "options": [
+            "Zwei Brezeln und Mandeln",
+            "Zwei große Käse",
+            "Ein Messer und eine Gabel"
+          ],
+          "answer": 0,
+          "translation": "What is lying at the front?"
+        }
+      ],
+      "audio": "audio/tts/meisterinnen-h2.mp3"
+    },
+    {
+      "id": "h3",
+      "title": "Das Selbstporträt von Judith Leyster",
+      "titleTranslation": "Judith Leyster's self-portrait",
+      "text": "Führerin: Hier sehen Sie das Selbstporträt von Judith Leyster. Sie wird 1609 in Haarlem in den Niederlanden geboren.\nBen: Sie sitzt vor einer Staffelei und dreht sich zu uns um. Und sie lächelt!\nFührerin: Genau. In der Hand hält sie einen Pinsel. Auf der Staffelei malt sie einen lachenden Mann mit einer Geige.\nBen: Er trägt eine blaue Mütze, oder?\nFührerin: Ja. 1633 nimmt die Gilde der Maler in Haarlem sie auf. Sie ist eine der ersten Frauen dort und hat bald eine eigene Werkstatt.\nBen: Warum kennt man sie dann heute so wenig?\nFührerin: Nach ihrem Tod ist sie vergessen. Viele ihrer Bilder hält man lange für Bilder von Frans Hals. Erst 1893 erkennt ein Experte ihr Zeichen, ein J und ein L mit einem Stern.",
+      "questions": [
+        {
+          "q": "Wo wird Judith Leyster geboren?",
+          "options": [
+            "In Antwerpen",
+            "In Paris",
+            "In Haarlem"
+          ],
+          "answer": 2,
+          "translation": "Where is Judith Leyster born?"
+        },
+        {
+          "q": "Was hält sie in der Hand?",
+          "options": [
+            "Einen Pinsel",
+            "Eine Geige",
+            "Eine Rose"
+          ],
+          "answer": 0,
+          "translation": "What is she holding in her hand?"
+        },
+        {
+          "q": "Was malt sie auf der Staffelei?",
+          "options": [
+            "Ein Stillleben mit Käse",
+            "Einen lachenden Mann mit einer Geige",
+            "Eine Königin"
+          ],
+          "answer": 1,
+          "translation": "What is she painting on the easel?"
+        },
+        {
+          "q": "Was passiert im Jahr 1633?",
+          "options": [
+            "Sie geht nach Paris",
+            "Sie stirbt",
+            "Die Gilde der Maler nimmt sie auf"
+          ],
+          "answer": 2,
+          "translation": "What happens in 1633?"
+        },
+        {
+          "q": "Wofür hält man ihre Bilder lange?",
+          "options": [
+            "Für Bilder von Frans Hals",
+            "Für Fälschungen aus Paris",
+            "Für Bilder von ihrem Vater"
+          ],
+          "answer": 0,
+          "translation": "What are her paintings thought to be for a long time?"
+        }
+      ],
+      "audio": "audio/tts/meisterinnen-h3.mp3"
+    },
+    {
+      "id": "h4",
+      "title": "Élisabeth Vigée Le Brun und die Königin",
+      "titleTranslation": "Élisabeth Vigée Le Brun and the queen",
+      "text": "Élisabeth Vigée Le Brun wird 1755 in Paris geboren. Schon als junge Frau ist sie eine berühmte Porträtmalerin.\nSie malt die Königin Marie Antoinette viele Male. 1783 zeigt sie die Königin in einem einfachen weißen Kleid aus Baumwolle. Die Leute in Paris finden das skandalös.\nDarum malt sie schnell ein neues Bild. Jetzt trägt die Königin ein silbergraues Kleid aus Seide und einen Hut mit Federn.\nIhre Haare sind gepudert. In der Hand hält sie nur eine einzige große, rosa Rose.\n1789 beginnt die Französische Revolution. Élisabeth flieht aus Frankreich und arbeitet in Italien, Österreich und Russland.\nIn ihrem Leben malt sie über sechshundert Porträts.",
+      "questions": [
+        {
+          "q": "Was ist Élisabeth schon als junge Frau?",
+          "options": [
+            "Eine Lehrerin",
+            "Eine berühmte Porträtmalerin",
+            "Eine Hofdame"
+          ],
+          "answer": 1,
+          "translation": "What is Élisabeth already as a young woman?"
+        },
+        {
+          "q": "Warum malt sie ein neues Bild von der Königin?",
+          "options": [
+            "Die Leute finden das erste Kleid skandalös",
+            "Das erste Bild ist verbrannt",
+            "Die Königin ist krank"
+          ],
+          "answer": 0,
+          "translation": "Why does she paint a new picture of the queen?"
+        },
+        {
+          "q": "Woraus ist das neue Kleid?",
+          "options": [
+            "Aus Baumwolle",
+            "Aus Wolle",
+            "Aus Seide"
+          ],
+          "answer": 2,
+          "translation": "What is the new dress made of?"
+        },
+        {
+          "q": "Was hält die Königin in der Hand?",
+          "options": [
+            "Einen ganzen Strauß",
+            "Eine einzige rosa Rose",
+            "Einen Fächer"
+          ],
+          "answer": 1,
+          "translation": "What is the queen holding in her hand?"
+        },
+        {
+          "q": "Was macht Élisabeth im Jahr 1789?",
+          "options": [
+            "Sie flieht aus Frankreich",
+            "Sie heiratet in Paris",
+            "Sie hört auf zu malen"
+          ],
+          "answer": 0,
+          "translation": "What does Élisabeth do in 1789?"
+        }
+      ],
+      "audio": "audio/tts/meisterinnen-h4.mp3"
+    }
+  ]
+}

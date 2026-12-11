@@ -1,0 +1,539 @@
+{
+  "id": "malerinnen",
+  "title": "Malerinnen von 1850 bis 1950",
+  "titleTranslation": "Women painters from 1850 to 1950",
+  "variety": "de",
+  "status": "published",
+  "cards": [
+    {
+      "id": "markt",
+      "term": "der Markt",
+      "plural": "die Märkte",
+      "translation": "market",
+      "example": "Rosa Bonheur malt Pferde auf einem Markt in Paris.",
+      "exampleTranslation": "Rosa Bonheur paints horses at a market in Paris.",
+      "hint": "Dort kauft und verkauft man draußen Obst, Gemüse oder Tiere.",
+      "audio": "audio/tts/malerinnen-markt.mp3",
+      "exampleAudio": "audio/tts/malerinnen-markt-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-markt-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-markt-tipp.mp3"
+    },
+    {
+      "id": "hund",
+      "term": "der Hund",
+      "plural": "die Hunde",
+      "translation": "dog",
+      "example": "Auf dem falschen Bild läuft vorne ein Hund.",
+      "exampleTranslation": "In the fake painting, a dog is running at the front.",
+      "hint": "Ein Haustier. Es bellt und spielt gern mit einem Ball.",
+      "audio": "audio/tts/malerinnen-hund.mp3",
+      "exampleAudio": "audio/tts/malerinnen-hund-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-hund-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-hund-tipp.mp3"
+    },
+    {
+      "id": "staub",
+      "term": "der Staub",
+      "translation": "dust",
+      "example": "Die Pferde machen auf dem Platz viel Staub.",
+      "exampleTranslation": "The horses make a lot of dust on the square.",
+      "hint": "Ganz feiner, trockener Schmutz. Er liegt zum Beispiel auf alten Möbeln.",
+      "audio": "audio/tts/malerinnen-staub.mp3",
+      "exampleAudio": "audio/tts/malerinnen-staub-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-staub-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-staub-tipp.mp3"
+    },
+    {
+      "id": "vordergrund",
+      "term": "der Vordergrund",
+      "translation": "foreground",
+      "example": "Im Vordergrund links sieht man nur Sand und Schatten.",
+      "exampleTranslation": "In the foreground on the left you only see sand and shadow.",
+      "hint": "Der Teil vom Bild, der ganz vorne und nahe ist. Das Gegenteil vom Hintergrund.",
+      "audio": "audio/tts/malerinnen-vordergrund.mp3",
+      "exampleAudio": "audio/tts/malerinnen-vordergrund-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-vordergrund-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-vordergrund-tipp.mp3"
+    },
+    {
+      "id": "schornstein",
+      "term": "der Schornstein",
+      "plural": "die Schornsteine",
+      "translation": "chimney",
+      "example": "Neben dem Haus steht ein hoher, rotbrauner Schornstein.",
+      "exampleTranslation": "Next to the house stands a tall, red-brown chimney.",
+      "hint": "Ein hohes Rohr auf einem Haus oder bei einer Fabrik. Dort kommt der Rauch heraus.",
+      "audio": "audio/tts/malerinnen-schornstein.mp3",
+      "exampleAudio": "audio/tts/malerinnen-schornstein-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-schornstein-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-schornstein-tipp.mp3"
+    },
+    {
+      "id": "feld",
+      "term": "das Feld",
+      "plural": "die Felder",
+      "translation": "field",
+      "example": "Rechts neben dem Haus leuchtet ein gelbes Feld.",
+      "exampleTranslation": "To the right of the house, a yellow field is glowing.",
+      "hint": "Ein großes Stück Land. Dort wachsen zum Beispiel Weizen oder Mais.",
+      "audio": "audio/tts/malerinnen-feld.mp3",
+      "exampleAudio": "audio/tts/malerinnen-feld-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-feld-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-feld-tipp.mp3"
+    },
+    {
+      "id": "mohnblume",
+      "term": "die Mohnblume",
+      "plural": "die Mohnblumen",
+      "translation": "poppy",
+      "example": "Auf dem falschen Bild blühen rote Mohnblumen.",
+      "exampleTranslation": "In the fake painting, red poppies are blooming.",
+      "hint": "Eine rote Blume mit dünnen, zarten Blättern. Sie wächst oft neben dem Getreide.",
+      "audio": "audio/tts/malerinnen-mohnblume.mp3",
+      "exampleAudio": "audio/tts/malerinnen-mohnblume-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-mohnblume-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-mohnblume-tipp.mp3"
+    },
+    {
+      "id": "dach",
+      "term": "das Dach",
+      "plural": "die Dächer",
+      "translation": "roof",
+      "example": "Das graue Haus hat ein rotes Dach.",
+      "exampleTranslation": "The grey house has a red roof.",
+      "hint": "Es ist ganz oben auf dem Haus und schützt vor Regen und Schnee.",
+      "audio": "audio/tts/malerinnen-dach.mp3",
+      "exampleAudio": "audio/tts/malerinnen-dach-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-dach-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-dach-tipp.mp3"
+    },
+    {
+      "id": "unterschrift",
+      "term": "die Unterschrift",
+      "plural": "die Unterschriften",
+      "translation": "signature",
+      "example": "Unten links steht die Unterschrift der Künstlerin in Bleistift.",
+      "exampleTranslation": "At the bottom left is the artist's signature in pencil.",
+      "hint": "Den eigenen Namen mit der Hand schreiben, zum Beispiel unter einen Vertrag.",
+      "audio": "audio/tts/malerinnen-unterschrift.mp3",
+      "exampleAudio": "audio/tts/malerinnen-unterschrift-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-unterschrift-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-unterschrift-tipp.mp3"
+    },
+    {
+      "id": "kreis",
+      "term": "der Kreis",
+      "plural": "die Kreise",
+      "translation": "circle",
+      "example": "Sophie Taeuber-Arp liebt Kreise, Linien und klare Formen.",
+      "exampleTranslation": "Sophie Taeuber-Arp loves circles, lines and clear shapes.",
+      "hint": "Eine runde Form, wie ein Ring oder die Sonne.",
+      "audio": "audio/tts/malerinnen-kreis.mp3",
+      "exampleAudio": "audio/tts/malerinnen-kreis-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-kreis-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-kreis-tipp.mp3"
+    },
+    {
+      "id": "waagerecht",
+      "term": "waagerecht",
+      "translation": "horizontal",
+      "example": "Unten geht eine dünne, waagerechte Linie durch das Bild.",
+      "exampleTranslation": "At the bottom, a thin horizontal line runs through the picture.",
+      "hint": "Flach von links nach rechts, wie der Horizont. Das Gegenteil von senkrecht.",
+      "audio": "audio/tts/malerinnen-waagerecht.mp3",
+      "exampleAudio": "audio/tts/malerinnen-waagerecht-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-waagerecht-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-waagerecht-tipp.mp3"
+    },
+    {
+      "id": "schein",
+      "term": "der Schein",
+      "plural": "die Scheine",
+      "translation": "banknote",
+      "example": "Von 1995 bis 2016 ist ihr Gesicht auf dem Fünfzig-Franken-Schein.",
+      "exampleTranslation": "From 1995 to 2016 her face is on the fifty-franc note.",
+      "hint": "Geld aus Papier. Das Gegenteil von einer Münze.",
+      "audio": "audio/tts/malerinnen-schein.mp3",
+      "exampleAudio": "audio/tts/malerinnen-schein-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-schein-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-schein-tipp.mp3"
+    },
+    {
+      "id": "augenbraue",
+      "term": "die Augenbraue",
+      "plural": "die Augenbrauen",
+      "translation": "eyebrow",
+      "example": "Frida Kahlo hat dichte, zusammengewachsene Augenbrauen.",
+      "exampleTranslation": "Frida Kahlo has thick eyebrows that grow together.",
+      "hint": "Haare über dem Auge, unter der Stirn.",
+      "audio": "audio/tts/malerinnen-augenbraue.mp3",
+      "exampleAudio": "audio/tts/malerinnen-augenbraue-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-augenbraue-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-augenbraue-tipp.mp3"
+    },
+    {
+      "id": "schmetterling",
+      "term": "der Schmetterling",
+      "plural": "die Schmetterlinge",
+      "translation": "butterfly",
+      "example": "In ihren Haaren sitzen zwei silberne Schmetterlinge.",
+      "exampleTranslation": "Two silver butterflies sit in her hair.",
+      "hint": "Ein Insekt mit großen, bunten Flügeln.",
+      "audio": "audio/tts/malerinnen-schmetterling.mp3",
+      "exampleAudio": "audio/tts/malerinnen-schmetterling-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-schmetterling-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-schmetterling-tipp.mp3"
+    },
+    {
+      "id": "dorn",
+      "term": "der Dorn",
+      "plural": "die Dornen",
+      "translation": "thorn",
+      "example": "Um den Hals trägt sie eine Kette aus Dornen.",
+      "exampleTranslation": "Around her neck she wears a necklace of thorns.",
+      "hint": "Spitz und hart, zum Beispiel an einer Rose. Es tut weh, wenn man ihn berührt.",
+      "audio": "audio/tts/malerinnen-dorn.mp3",
+      "exampleAudio": "audio/tts/malerinnen-dorn-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-dorn-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-dorn-tipp.mp3"
+    },
+    {
+      "id": "kolibri",
+      "term": "der Kolibri",
+      "plural": "die Kolibris",
+      "translation": "hummingbird",
+      "example": "An der Kette hängt ein kleiner toter Kolibri.",
+      "exampleTranslation": "A small dead hummingbird hangs on the necklace.",
+      "hint": "Ein winziger, bunter Vogel. Er kann in der Luft stehen bleiben.",
+      "audio": "audio/tts/malerinnen-kolibri.mp3",
+      "exampleAudio": "audio/tts/malerinnen-kolibri-satz.mp3",
+      "gapAudio": "audio/tts/malerinnen-kolibri-luecke.mp3",
+      "hintAudio": "audio/tts/malerinnen-kolibri-tipp.mp3"
+    }
+  ],
+  "cloze": [
+    {
+      "id": "k1",
+      "text": "Rosa Bonheur braucht eine Erlaubnis der Polizei, damit sie ___ tragen darf.",
+      "answers": [
+        "Hosen"
+      ],
+      "options": [
+        "Hosen",
+        "Hüte",
+        "Schuhe"
+      ],
+      "translation": "Rosa Bonheur needs permission from the police to be allowed to wear trousers.",
+      "hint": "Kleidung für die Beine. Damals trugen sie nur Männer."
+    },
+    {
+      "id": "k2",
+      "text": "1865 bekommt Rosa Bonheur als erste Malerin den Orden der ___.",
+      "answers": [
+        "Ehrenlegion"
+      ],
+      "options": [
+        "Ehrenlegion",
+        "Königin",
+        "Akademie"
+      ],
+      "translation": "In 1865 Rosa Bonheur is the first woman painter to receive the Legion of Honour.",
+      "hint": "Ein sehr hoher Orden in Frankreich. Napoleon hat ihn gegründet."
+    },
+    {
+      "id": "k3",
+      "text": "Marianne von Werefkin lebt ab 1918 in ___ am Lago Maggiore.",
+      "answers": [
+        "Ascona"
+      ],
+      "options": [
+        "Ascona",
+        "Davos",
+        "Zürich"
+      ],
+      "translation": "From 1918 Marianne von Werefkin lives in Ascona on Lake Maggiore.",
+      "hint": "Ein kleiner Ort im Tessin, im Süden der Schweiz."
+    },
+    {
+      "id": "k4",
+      "text": "In Zürich gehört Sophie Taeuber-Arp zur Bewegung ___.",
+      "answers": [
+        "Dada"
+      ],
+      "options": [
+        "Dada",
+        "Bauhaus",
+        "Pop-Art"
+      ],
+      "translation": "In Zurich, Sophie Taeuber-Arp belongs to the Dada movement.",
+      "hint": "Ein kurzes Wort mit zwei gleichen Silben, so wie ein Baby spricht."
+    },
+    {
+      "id": "k5",
+      "text": "Frida Kahlo hat mit ___ Jahren einen schweren Unfall.",
+      "answers": [
+        "achtzehn",
+        "18"
+      ],
+      "options": [
+        "achtzehn",
+        "acht",
+        "achtzig"
+      ],
+      "translation": "Frida Kahlo has a serious accident at the age of eighteen.",
+      "hint": "Zehn plus acht."
+    },
+    {
+      "id": "k6",
+      "text": "Das blaue Haus von Frida Kahlo heißt auf Spanisch Casa ___.",
+      "answers": [
+        "Azul"
+      ],
+      "options": [
+        "Azul",
+        "Roja",
+        "Blanca"
+      ],
+      "translation": "Frida Kahlo's blue house is called Casa Azul in Spanish.",
+      "hint": "Das spanische Wort für Blau."
+    }
+  ],
+  "listening": [
+    {
+      "id": "h1",
+      "title": "Rosa Bonheur und der Pferdemarkt",
+      "titleTranslation": "Rosa Bonheur and the horse fair",
+      "text": "Rosa Bonheur wird 1822 in Bordeaux in Frankreich geboren. Sie liebt Tiere über alles.\nUm Pferde genau zu studieren, geht sie auf Pferdemärkte und in Schlachthöfe. Dort trägt sie Hosen, das ist praktischer und sicherer.\nAber Frauen dürfen damals keine Hosen tragen. Rosa braucht dafür eine Erlaubnis von der Polizei.\nIhr berühmtestes Bild ist sehr breit, über fünf Meter. Es zeigt einen Pferdemarkt in Paris.\nViele braune und weiße Pferde bewegen sich nach links, und Männer halten sie fest. Der Sand ist staubig, und hinten stehen hohe Bäume.\n1865 bekommt sie als erste Malerin den Orden der Ehrenlegion. Heute hängt der Pferdemarkt im Metropolitan Museum in New York.",
+      "questions": [
+        {
+          "q": "Was liebt Rosa Bonheur über alles?",
+          "options": [
+            "Musik",
+            "Tiere",
+            "Bücher"
+          ],
+          "answer": 1,
+          "translation": "What does Rosa Bonheur love more than anything?"
+        },
+        {
+          "q": "Was trägt sie auf den Pferdemärkten?",
+          "options": [
+            "Hosen",
+            "Ein langes Kleid",
+            "Einen Hut mit Federn"
+          ],
+          "answer": 0,
+          "translation": "What does she wear at the horse markets?"
+        },
+        {
+          "q": "Wer muss ihr das erlauben?",
+          "options": [
+            "Ihr Vater",
+            "Der König",
+            "Die Polizei"
+          ],
+          "answer": 2,
+          "translation": "Who has to allow it?"
+        },
+        {
+          "q": "Wie breit ist ihr berühmtestes Bild?",
+          "options": [
+            "Etwa einen Meter",
+            "Über fünf Meter",
+            "Zwanzig Zentimeter"
+          ],
+          "answer": 1,
+          "translation": "How wide is her most famous painting?"
+        },
+        {
+          "q": "Wohin bewegen sich die Pferde?",
+          "options": [
+            "Nach links",
+            "Nach rechts",
+            "In den Wald"
+          ],
+          "answer": 0,
+          "translation": "Which way are the horses moving?"
+        }
+      ],
+      "audio": "audio/tts/malerinnen-h1.mp3"
+    },
+    {
+      "id": "h2",
+      "title": "Marianne von Werefkin",
+      "titleTranslation": "Marianne von Werefkin",
+      "text": "Marianne von Werefkin wird 1860 in Russland geboren. Schon dort ist sie eine bekannte Malerin.\n1896 zieht sie nach München. In ihrer Wohnung treffen sich viele junge Künstler, auch Kandinsky und Gabriele Münter.\nSie malt in starken, dunklen Farben und mit festen Umrissen, wie die Expressionisten.\nAuf einem Bild sieht man eine kleine Fabrik in den Bergen. Neben einem grauen Haus mit rotem Dach steht ein hoher, rotbrauner Schornstein.\nVor dem Haus liegen zwei rostrote Rohre, und ein dunkler Mann mit Hut geht den Weg hinunter. Hinten stehen blaue Berge mit Schnee, und rechts leuchtet ein gelbes Feld.\nAb 1918 lebt sie in Ascona am Lago Maggiore in der Schweiz. Dort stirbt sie 1938.",
+      "questions": [
+        {
+          "q": "Wohin zieht sie im Jahr 1896?",
+          "options": [
+            "Nach Paris",
+            "Nach Zürich",
+            "Nach München"
+          ],
+          "answer": 2,
+          "translation": "Where does she move to in 1896?"
+        },
+        {
+          "q": "Wer trifft sich in ihrer Wohnung?",
+          "options": [
+            "Viele junge Künstler",
+            "Politiker aus Russland",
+            "Ihre Schülerinnen aus der Schule"
+          ],
+          "answer": 0,
+          "translation": "Who meets in her apartment?"
+        },
+        {
+          "q": "Wie malt sie?",
+          "options": [
+            "Mit zarten, hellen Farben",
+            "Mit starken, dunklen Farben und festen Umrissen",
+            "Nur mit Schwarz und Weiß"
+          ],
+          "answer": 1,
+          "translation": "How does she paint?"
+        },
+        {
+          "q": "Was steht neben dem grauen Haus?",
+          "options": [
+            "Eine Kirche",
+            "Ein großer Baum",
+            "Ein hoher Schornstein"
+          ],
+          "answer": 2,
+          "translation": "What stands next to the grey house?"
+        },
+        {
+          "q": "Wo lebt sie ab 1918?",
+          "options": [
+            "In Ascona",
+            "In Davos",
+            "In München"
+          ],
+          "answer": 0,
+          "translation": "Where does she live from 1918?"
+        }
+      ],
+      "audio": "audio/tts/malerinnen-h2.mp3"
+    },
+    {
+      "id": "h3",
+      "title": "Sophie Taeuber-Arp und der alte Geldschein",
+      "titleTranslation": "Sophie Taeuber-Arp and the old banknote",
+      "text": "Marco: Schau mal, ein alter Fünfzig-Franken-Schein. Wer ist die Frau darauf?\nLena: Das ist Sophie Taeuber-Arp. Sie wurde 1889 in Davos geboren.\nMarco: Was hat sie gemacht?\nLena: Sie war Malerin, Tänzerin und Designerin. In Zürich gehörte sie zur Bewegung Dada. Dort hat sie mit Masken getanzt.\nMarco: Und wie sehen ihre Bilder aus?\nLena: Sie liebte Kreise, Linien und klare Formen. Auf einer Zeichnung sieht man dicke, schwarze Kreise wie eine Spirale.\nMarco: Und unten steht ihre Unterschrift?\nLena: Ja, mit Bleistift, unter einer dünnen, waagerechten Linie. Ihr Gesicht war von 1995 bis 2016 auf diesem Schein.",
+      "questions": [
+        {
+          "q": "Wo wurde Sophie Taeuber-Arp geboren?",
+          "options": [
+            "In Zürich",
+            "In Davos",
+            "In Basel"
+          ],
+          "answer": 1,
+          "translation": "Where was Sophie Taeuber-Arp born?"
+        },
+        {
+          "q": "Was war sie von Beruf?",
+          "options": [
+            "Malerin, Tänzerin und Designerin",
+            "Lehrerin und Ärztin",
+            "Sängerin"
+          ],
+          "answer": 0,
+          "translation": "What was her profession?"
+        },
+        {
+          "q": "Was liebte sie in ihren Bildern?",
+          "options": [
+            "Blumen und Tiere",
+            "Berge und Seen",
+            "Kreise, Linien und klare Formen"
+          ],
+          "answer": 2,
+          "translation": "What did she love in her pictures?"
+        },
+        {
+          "q": "Womit steht die Unterschrift auf der Zeichnung?",
+          "options": [
+            "Mit roter Farbe",
+            "Mit Bleistift",
+            "Mit Tinte"
+          ],
+          "answer": 1,
+          "translation": "What is the signature on the drawing written with?"
+        },
+        {
+          "q": "Bis wann war ihr Gesicht auf dem Schein?",
+          "options": [
+            "Bis 2016",
+            "Bis 1995",
+            "Es ist heute noch darauf"
+          ],
+          "answer": 0,
+          "translation": "Until when was her face on the banknote?"
+        }
+      ],
+      "audio": "audio/tts/malerinnen-h3.mp3"
+    },
+    {
+      "id": "h4",
+      "title": "Frida Kahlo und der Kolibri",
+      "titleTranslation": "Frida Kahlo and the hummingbird",
+      "text": "Frida Kahlo wird 1907 in Coyoacán bei Mexiko-Stadt geboren. Ihr Haus ist blau, man nennt es Casa Azul, das blaue Haus.\nMit achtzehn Jahren hat sie einen schweren Unfall mit dem Bus. Sie muss lange im Bett liegen, und dort beginnt sie zu malen.\nÜber ihrem Bett hängt ein Spiegel. Darum malt sie sehr oft sich selbst.\nAuf einem Selbstporträt von 1940 schaut sie uns direkt an. Sie hat dichte, zusammengewachsene Augenbrauen, und in ihren Haaren sitzen zwei Schmetterlinge.\nUm den Hals trägt sie eine Kette aus Dornen. Daran hängt ein kleiner toter Kolibri.\nLinks sitzt ein Affe, rechts eine schwarze Katze, und hinter ihr wachsen große grüne Blätter.",
+      "questions": [
+        {
+          "q": "Wie nennt man das Haus von Frida Kahlo?",
+          "options": [
+            "Das rote Haus",
+            "Das blaue Haus",
+            "Das gelbe Haus"
+          ],
+          "answer": 1,
+          "translation": "What is Frida Kahlo's house called?"
+        },
+        {
+          "q": "Was passiert, als sie achtzehn Jahre alt ist?",
+          "options": [
+            "Sie hat einen schweren Unfall mit dem Bus",
+            "Sie zieht nach Paris",
+            "Sie heiratet"
+          ],
+          "answer": 0,
+          "translation": "What happens when she is eighteen?"
+        },
+        {
+          "q": "Warum malt sie so oft sich selbst?",
+          "options": [
+            "Ihr Lehrer will es so",
+            "Sie hat viele Fotos von sich",
+            "Über ihrem Bett hängt ein Spiegel"
+          ],
+          "answer": 2,
+          "translation": "Why does she paint herself so often?"
+        },
+        {
+          "q": "Was trägt sie um den Hals?",
+          "options": [
+            "Eine Kette aus Perlen",
+            "Eine Kette aus Dornen",
+            "Einen bunten Schal"
+          ],
+          "answer": 1,
+          "translation": "What is she wearing around her neck?"
+        },
+        {
+          "q": "Was sitzt rechts im Bild?",
+          "options": [
+            "Eine schwarze Katze",
+            "Ein Affe",
+            "Ein Papagei"
+          ],
+          "answer": 0,
+          "translation": "What is sitting on the right of the painting?"
+        }
+      ],
+      "audio": "audio/tts/malerinnen-h4.mp3"
+    }
+  ]
+}
